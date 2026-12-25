@@ -1,0 +1,6 @@
+work/
+out/
+*.deb
+*.lha
+*.tar
+*.tar.*
