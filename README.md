@@ -40,6 +40,11 @@ ppc-warpos-g++ -O2 -std=gnu++17 -o hello_cpp tests/hello_cpp.cc
 - Installs cleanly into `/opt/ppc-warpos` instead of `/gg`, with `%R` sysroot-relocatable specs (`patches/gcc/warpos-relocatable-prefix.patch`), so the toolchain works out of `/opt/ppc-warpos` or any relocated directory.
 - Split into two `.deb` packages to keep the 100% open-source toolchain (`ppc-warpos-gcc`) cleanly separated from the AmigaOS/WarpOS NDK headers (`ppc-warpos-sdk`).
 
+## Emu68 PowerPC JIT Compatibility
+
+- Verified live on **PiStorm32-lite + Raspberry Pi CM5** running **Emu68 `v1.1-b.2` or newer** (C, C++17 `throw`/`catch` exceptions, SDL/MiniGL, `GPMark_WOS`, and `FFmpeg 6.1.2` H.264 1080p).
+- Requires **Emu68 `v1.1-b.2+`** (includes the `powerpc.library` `PPC_DosLib` fix for `Newlib_WarpOS` binaries and the indexed-update load fix for GCC 9 C++ `.eh_frame` exception unwinding).
+
 ## Credits & Licenses
 
 - **Dennis Boon** — `ppc-warpos-gcc` 1.0 ([Aminet](https://aminet.net/dev/gcc/ppc-warpos-gcc.readme)) & [Newlib_WarpOS](https://github.com/DvdBoon/Newlib_WarpOS)
